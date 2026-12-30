@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pung · 设置指南</title>
+<meta name="description" content="用 Pung 把口述整理成可以直接编辑的文字。语音由谁识别、文字交给哪个模型，都由你选择。">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Pung · 设置指南">
+<meta property="og:description" content="用 Pung 把口述整理成可以直接编辑的文字。语音由谁识别、文字交给哪个模型，都由你选择。">
+<meta property="og:image" content="https://iameteor.github.io/Pung/assets/voice-to-page.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://iameteor.github.io/Pung/index.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://iameteor.github.io/Pung/index.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://iameteor.github.io/Pung/zh-Hant.html">
+<link rel="alternate" hreflang="en" href="https://iameteor.github.io/Pung/en.html">
+<link rel="alternate" hreflang="fr" href="https://iameteor.github.io/Pung/fr.html">
+<link rel="alternate" hreflang="es" href="https://iameteor.github.io/Pung/es.html">
+<link rel="alternate" hreflang="vi" href="https://iameteor.github.io/Pung/vi.html">
+<link rel="alternate" hreflang="id" href="https://iameteor.github.io/Pung/id.html">
+<link rel="alternate" hreflang="th" href="https://iameteor.github.io/Pung/th.html">
+<link rel="icon" href="assets/pung.png">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><img src="assets/pung.png" width="40" height="40" alt="">Pung</a>
+<nav><a href="#features">使用场景</a><a class="start" href="#setup">快速上手</a><details><summary aria-label="选择语言 · 简体中文">简体中文</summary><div class="langlist"><a lang="zh-Hans" hreflang="zh-Hans" href="index.html" aria-current="page">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="zh-Hant.html">繁體中文</a><a lang="en" hreflang="en" href="en.html">English</a><a lang="fr" hreflang="fr" href="fr.html">Français</a><a lang="es" hreflang="es" href="es.html">Español</a><a lang="vi" hreflang="vi" href="vi.html">Tiếng Việt</a><a lang="id" hreflang="id" href="id.html">Bahasa Indonesia</a><a lang="th" hreflang="th" href="th.html">ภาษาไทย</a></div></details></nav>
+</header>
+<main>
+<section class="hero"><div><span class="eyebrow">PUNG &nbsp; / &nbsp; macOS</span><h1>开口说，落笔在光标处。</h1><p>用 Pung 把口述整理成可以直接编辑的文字。语音由谁识别、文字交给哪个模型，都由你选择。</p>
+<div class="buttons"><a class="button" href="#setup">快速上手 <span aria-hidden="true">↓</span></a><a href="https://github.com/iaMeteor/Pung/blob/main/README.md">GitHub 指南 ↗</a></div></div>
+<img src="assets/voice-to-page.jpg" width="1536" height="1024" alt="开口说，落笔在光标处。"></section>
+<section class="example" aria-label="改口也能跟上">
+<div><div class="tag">你说<img src="assets/listening.png" alt="" width="128" height="26"></div><blockquote>呃，周三开会……不对，周四下午三点，记得带上 API 文档。</blockquote></div>
+<div><div class="tag">整理后<span aria-hidden="true">↵</span></div><blockquote>周四下午三点开会，记得带上 API 文档。<b aria-hidden="true"></b></blockquote></div>
+</section>
+<section class="section" id="features"><div class="heading"><h2>使用场景</h2><p>本指南以 macOS 直发版中文界面为例。其他平台的功能和快捷键有所不同。</p></div>
+<div class="features"><figure><a href="assets/capture.png"><img src="assets/capture.png" width="344" height="345" alt="在原处听写" class="shot" loading="lazy"></a><div><h3>在原处听写</h3><p>把光标放在输入框，轻按左 Ctrl 开始，说完再按一次。开启自动粘贴后，成稿会填回原处。无法回填时，点浮窗里的「复制」。</p></div></figure>
+<figure><a href="assets/translate.png"><img src="assets/translate.png" width="820" height="534" alt="边说边译" class="shot" loading="lazy"></a><div><h3>边说边译</h3><p>在首页点「翻译 · 英文」选择目标语言，支持 16 种。只翻译一次，按 ⌥ Shift E。想回到普通听写，点「智能整理」或「保留原文」。</p></div></figure>
+<figure><a href="assets/ask.png"><img src="assets/ask.png" width="440" height="340" alt="随口提问" class="shot" loading="lazy"></a><div><h3>随口提问</h3><p>点击「百科问答」，在主窗口查看回答。用已启用的问答快捷键提问，答案会显示在浮窗中。可手动复制，Pung 不会自动粘贴答案或搜索网页。</p></div></figure>
+</div></section>
+<section class="section" id="setup"><div class="heading"><h2>在 Mac 上开始</h2><span class="eyebrow">01 – 04</span></div>
+<div class="steps"><div><div class="step"><span class="stepnum">01</span><div><h3>首次打开</h3><p>安装后打开 Pung，允许使用麦克风。要在其他应用里用单键听写和自动粘贴，请在「系统设置 → 隐私与安全性 → 辅助功能」中开启 Pung。</p></div></div>
+<div class="step"><span class="stepnum">02</span><div><h3>选择语音识别</h3><p>打开「偏好设置 → 识别与模型」。系统语音识别不需要密钥。使用阿里云百炼实时识别时，在上方填入自己的 DashScope API Key，确认录音和词库提示的接收方并测试连接。</p><details><summary>自定义 ASR</summary><p>自建服务可选「自定义 ASR」。目前支持免鉴权的 OpenAI 兼容转写接口，填写地址和模型名，点「试音并启用」。公网请使用 HTTPS。</p></details></div></div>
+<div class="step"><span class="stepnum">03</span><div><h3>连接文字模型</h3><p>在下方开启「整理与翻译」，选服务商，展开「连接设置」。核对模型名，填入自己的模型 API Key，确认接收方后允许发送文字与词库，点「保存密钥并测试」。只需转写可跳过。</p></div></div>
+<div class="step"><span class="stepnum">04</span><div><h3>试说一句</h3><p>打开一个空白输入框，按左 Ctrl 说一句话，再按一次，核对文字。若其他听写工具也在用左 Ctrl，到「操作与快捷键」换一个键。</p></div></div>
+</div><figure><a href="assets/connect.png"><img src="assets/connect.png" width="780" height="806" alt="两种服务，分别填什么？" class="shot" loading="lazy"></a><figcaption>识别与模型 · 02 语音识别密钥 &nbsp; / &nbsp; 03 文字模型密钥</figcaption></figure></div>
+<div class="hints">
+<div><h3>操作与快捷键</h3><a href="assets/shortcuts.png"><img src="assets/shortcuts.png" width="780" height="600" alt="操作与快捷键" class="shot" loading="lazy"></a></div>
+<div><h3>输出语言</h3><a href="assets/preferences.png"><img src="assets/preferences.png" width="780" height="612" alt="输出语言" class="shot" loading="lazy"></a></div>
+</div></section>
+<section class="section info"><div><h3>隐私与数据</h3><p>录音由你主动开始。音频、文字和授权的词汇按设置发给相应服务，服务商可能收费或留存数据。正式版在本机保留文字，成功后删除录音，失败录音暂存供重试。</p></div><div><h3>遇到问题</h3><p>没有自动输入时，先检查辅助功能权限，并保持原窗口和光标不变。必要时从资料库复制，粘贴前先看是否已有文字，避免重复。</p><p>反馈时请说明系统版本、应用版本和复现步骤。请勿提交密钥、私人录音、完整服务地址或含个人内容的截图。</p></div></section>
+</main>
+<footer><div class="footnav"><a lang="zh-Hans" hreflang="zh-Hans" href="index.html" aria-current="page">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="zh-Hant.html">繁體中文</a><a lang="en" hreflang="en" href="en.html">English</a><a lang="fr" hreflang="fr" href="fr.html">Français</a><a lang="es" hreflang="es" href="es.html">Español</a><a lang="vi" hreflang="vi" href="vi.html">Tiếng Việt</a><a lang="id" hreflang="id" href="id.html">Bahasa Indonesia</a><a lang="th" hreflang="th" href="th.html">ภาษาไทย</a></div><p>界面截图均使用演示数据。 此仓库只含产品介绍和使用指南，不提供 Pung 应用或应用源码。MIT 许可仅适用于公开文档，不涵盖应用。</p>
+<div class="footnav"><a href="https://github.com/iaMeteor/Pung">iaMeteor / Pung ↗</a><a href="https://github.com/iaMeteor/Pung/blob/main/LICENSE">MIT</a><a href="#setup">快速上手 ↑</a></div></footer>
+</body></html>
